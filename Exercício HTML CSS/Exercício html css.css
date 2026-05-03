@@ -1,0 +1,44 @@
+/* questão 1 */
+img.IFRN {
+   height: 100px;
+   width: auto;
+}
+h1{
+    text-align: justify;
+    font-family: Arial;
+    padding: 0,10%;
+    color: rgb(22, 5, 182)
+}
+p{
+    text-align: justify;
+    font-size: 16px;
+    font-family: Arial;
+}
+  p.disquisao{
+    font-size: 13px;
+    
+  }
+  body{
+    margin-left: 33%;
+    margin-right: 33%;
+   }
+
+ /* questão 2 */
+
+   div.quadro{
+       font-family: Arial;
+       border: 3px solid rgb(0, 0, 0);
+       background-color: rgb(130, 246, 246);
+       padding: 20px;
+       text-align: center;
+      
+   }
+   strong.s2{
+       color: crimson;
+   }
+   em{
+     color: rgb(29, 28, 26);
+   }
+  /*questão 3 */
+
+   

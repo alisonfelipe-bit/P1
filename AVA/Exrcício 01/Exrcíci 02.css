@@ -1,0 +1,12 @@
+table , tr ,td, th{
+      border: 1px solid black;
+      width: 20%;
+}     
+tr, td{
+    width: 30%;
+}
+tfoot, th{
+    padding: 5px;
+    text-align: center;
+}
+
